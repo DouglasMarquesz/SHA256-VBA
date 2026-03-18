@@ -16,6 +16,8 @@ resultado = SHA256VBA("texto")
 2. No Excel
 =SHA256VBA(A1)
 
+3. Licença
+Este projeto é gratuito para uso tanto pessoal quanto comercial.
 
 ## US README (English)
 
@@ -36,3 +38,6 @@ result = SHA256VBA("text")
 
 2. In Excel
 =SHA256VBA(A1)
+
+3. License
+This project is free to use for both personal and commercial purposes.
